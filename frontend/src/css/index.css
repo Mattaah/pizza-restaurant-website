@@ -158,7 +158,6 @@ img
     font-family: "Arvo", serif;
     font-size: var(--fs-button);
     text-decoration: none;
-    min-width: 12.5rem;
     position: relative;
 
     margin-right: 3%;
@@ -282,6 +281,11 @@ img
         --logo-size: 8rem;
     }
     
+    /* NAVBAR */
+
+    .nav-link:hover::before
+    { width: 0; }
+
     /* HERO SECTION */
 
     .hero
@@ -300,6 +304,12 @@ img
 
     .hero-btn-wrap a
     { text-align: center; }
+
+    .hero-btn-wrap a:first-child
+    { padding: 2px 24px; }
+
+    .hero-btn-wrap a:last-child:hover::before
+    { width: 0; }
 }
 
 @media screen and (min-width: 898px) and (max-width: 1045px)
@@ -308,15 +318,23 @@ img
 
     :root
     {
-        --fs-h1: 3rem;
+        --fs-h1: 4rem;
         --fs-h2: 2rem;
-        --fs-txt: 1.125rem;
-        --fs-sub-txt: 0.625rem;
+        --fs-txt: 1.25rem;
+        --fs-sub-txt: 0.75rem;
         --fs-nav: 0.75rem;
-        --fs-button: 1rem;
+        --fs-button: 1.25rem;
 
         --logo-size: 8rem;
     } 
+
+    /* NAVBAR */
+
+    .nav
+    { margin-bottom: -3rem; }
+
+    .hero
+    { align-items: center; }  
 }
 
 @media screen and (min-width: 1046px) and (max-width: 1195px)
@@ -333,5 +351,15 @@ img
         --fs-button: 1.25rem;
 
         --logo-size: 8rem;
-    }    
+    }
+
+    /* NAVBAR */
+
+    .nav
+    { margin-bottom: -3rem; }
+
+    /* HERO SECTION */
+
+    .hero
+    { align-items: center; }    
 }
