@@ -1,21 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="src/css/index.css">
+    <script src="src/js/index.js" defer></script>
     <title>Veloci Pizza</title>
 </head>
+
 <body>
     <header class="header">
         <nav class="nav">
-            <div class="logo"><img src="assets/img/logo.png" alt="veloci-logo"></div>
+            <div class="logo-menu-wrapper">
+                <a href="#" class="logo"><img src="assets/img/logo.png" alt="veloci-logo"></a>
+                <svg id="hamburger-icon" class="menu-icon" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                    <path d="M0 0h24v24H0z" fill="none"/>
+                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                        stroke-width="1.5" d="M2.72 5.19h18.56M2.72 11.94h18.56M2.72 18.81h18.56"/>
+                </svg>
+            </div>
             <ul class="nav-links">
-                <li><a href="" class="nav-link">Início</a></li>
-                <li><a href="" class="nav-link">Nossa Pizza</a></li>
-                <li><a href="" class="nav-link">Cardápio</a></li>
-                <li><a href="" class="nav-link">Dúvidas frequentes</a></li>
-                <li><a href="" class="nav-link">Contatos</a></li>
+                <li><a href="#" class="nav-link active-link">Início</a></li>
+                <li><a href="#" class="nav-link">Segredos</a></li>
+                <li><a href="#" class="nav-link">Cardápio</a></li>
+                <li><a href="#" class="nav-link">Dúvidas</a></li>
+                <li><a href="#" class="nav-link">Contatos</a></li>
             </ul>
         </nav>
     </header>
@@ -37,7 +47,7 @@
                     <a href="#">Veja o cardápio</a>
                 </div>
             </div>
-            
+
             <div class="hero-img">
                 <img src="assets/img/pepperoni.png" alt="pizza-pepperoni">
             </div>
@@ -52,4 +62,5 @@
     </main>
     <footer></footer>
 </body>
+
 </html>
