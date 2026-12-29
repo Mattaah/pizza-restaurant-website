@@ -17,4 +17,24 @@ function listenNavToggle()
     });
 }
 
-listenNavToggle();
+function duplicateScroll()
+{
+    const scrollerBox = document.querySelectorAll('.scroller-inner');
+    scrollerBox.forEach((scroller) => {
+        const cards = Array.from(scroller.children);
+        cards.forEach((card) => {
+            let dup = card.cloneNode(true);
+            dup.setAttribute('aria-hidden', true);
+            scroller.appendChild(dup);
+        });
+    });
+}
+
+function init()
+{
+    listenNavToggle();
+    
+    duplicateScroll();
+}
+
+init();
