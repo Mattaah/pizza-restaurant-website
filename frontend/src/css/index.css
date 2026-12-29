@@ -135,7 +135,7 @@ img
     background: var(--brand-color);
     background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" transform="scale(1,-1)" viewBox="0 0 1000 100"><path d="M1000 0H0v52C62.5 28 125 4 250 4c250 0 250 96 500 96 125 0 187.5-24 250-48V0Z" fill="%23FFF"></path></svg>');
     background-repeat: no-repeat;
-    background-position: 0px 101%;
+    background-position: 0px 100.1%;
 }
 
 .title-desktop,.title-mobile
@@ -260,7 +260,7 @@ img
 .secret-section p
 {
     font-family: 'Arvo', serif;
-    margin-inline: 10%;
+    /* margin-inline: 10%; */
     font-size: var(--fs-txt);
 }
 
@@ -302,20 +302,22 @@ img
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
+    margin: 10%;
 }
 
 .desktop-secret-text-section h3
 { 
     font-size: var(--fs-h3); 
     word-break: break-word;
-    margin: 10px;
+    align-self: self-start;
 }
 
 /* REVIEWS */
 
 .reviews
 { 
-    border: 3px solid var(--accent-color);
+    outline: 3px solid var(--accent-color);
     margin-bottom: 100px;
 }
 
@@ -383,6 +385,7 @@ img
 .scroller-inner
 {
     display: flex;
+    flex-wrap: wrap;
     gap: 2rem;
 }
 
@@ -400,6 +403,7 @@ img
 
 .scroller[data-animated="true"] .scroller-inner
 { 
+    flex-wrap: nowrap;
     width: max-content;
     animation: scroll 40s linear infinite;
 }

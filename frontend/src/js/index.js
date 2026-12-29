@@ -30,11 +30,22 @@ function duplicateScroll()
     });
 }
 
+function createScrollAnimation()
+{
+    const scrollerOuter = document.querySelectorAll('.scroller');
+    scrollerOuter.forEach((scroller) => {
+        scroller.setAttribute('data-animated', true);
+    });
+
+    duplicateScroll();
+}
+
 function init()
 {
     listenNavToggle();
     
-    duplicateScroll();
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+    { createScrollAnimation(); }
 }
 
 init();
