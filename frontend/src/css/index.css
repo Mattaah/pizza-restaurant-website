@@ -90,7 +90,7 @@ img
     align-items: center;
 
              /* top right bottom left */
-    padding: 0 7%;
+    padding: .5% 7%;
     background: var(--brand-color);
 }
 
@@ -123,6 +123,8 @@ img
     
     position: relative;
 
+    background: none;
+    
     transition: all 500ms;
 }
 
@@ -617,6 +619,9 @@ img
 
 /* FAQ SECTION */
 
+.faq
+{ padding-top: 10%; }
+
 .faq h2
 { color: black; }
 
@@ -680,7 +685,6 @@ img
 
     .hero-btn-wrap a:first-child
     {
-        background: var(--sec-color);
         padding: 8px 36px;
         border-radius: 30px;
 
@@ -831,6 +835,8 @@ img
     {   
         margin-top: 10%;
         min-width: 20ch;
+
+        outline: 2px solid #FFEE00;
     }
 
     .hero-btn-wrap a:last-child:hover::before
