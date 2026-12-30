@@ -318,12 +318,12 @@ img
 .reviews
 { 
     outline: 3px solid var(--accent-color);
-    margin-bottom: 100px;
+    margin-block: 15%;
 }
 
 .reviews h2
 { 
-    margin-bottom: 5%;
+    margin-block: 5%;
     color: black; 
 } 
 
@@ -483,7 +483,7 @@ img
 
     :root
     {
-        --fs-h2: 1.25rem;
+        --fs-h2: 1.15rem;
         --fs-h3: 4rem;
 
         --fs-comment-txt: 1.15rem;
@@ -654,6 +654,9 @@ img
 
     /* REVIEWS */
 
+    .reviews
+    { margin-top: 25%;}
+
     .scroller[data-animated="true"]
     {
         overflow: hidden; 
@@ -667,7 +670,7 @@ img
     }
 
     .scroller[data-animated="true"] .scroller-inner
-    { animation: scroll 60s linear infinite; }
+    { animation: scroll 45s linear infinite; }
 
     .comment-box
     { max-width: 100%; }

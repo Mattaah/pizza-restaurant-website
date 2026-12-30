@@ -40,12 +40,28 @@ function createScrollAnimation()
     duplicateScroll();
 }
 
-function init()
+function swapReviewSection()
+{
+    const desktopSection = document.querySelector('.desktop-review');
+    const mobileSection  = document.querySelector('.mobile-review');
+
+    mobileSection.innerHTML = desktopSection.innerHTML;
+    desktopSection.innerHTML = "";
+
+    mobileSection.classList.add('reviews');
+    const mobileH2 = document.querySelector('.h2');
+    mobileH2.innerHTML = '+200 Clientes Confiando Em Nossas Pizzas!';
+}
+
+function initApp()
 {
     listenNavToggle();
     
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches)
     { createScrollAnimation(); }
+
+    if (window.matchMedia("(max-width: 798px").matches)
+    { swapReviewSection(); }
 }
 
-init();
+initApp();
