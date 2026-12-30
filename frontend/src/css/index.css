@@ -18,11 +18,17 @@
     --fs-h1: 5rem;
     --fs-h2: 1.75rem;
     --fs-h3: 5rem;
+
     --fs-txt: 1.5rem;
     --fs-sub-txt: 1rem;
     --fs-nav: 1.25rem;
     --fs-button: 1.5rem;
+
     --fs-comment-txt: 1.25rem;
+    --fs-sub-txt-menu: 1rem;
+    --fs-txt-menu: 1.25rem;
+    --fs-button-menu: 1.5rem; 
+    --fs-h1-menu: 5rem;
 
     --logo-size: 12.5rem;
 }
@@ -419,6 +425,83 @@ img
     }
 }
 
+/* MENU CALL TO ACTION */
+
+.mobile-menu
+{ display: none; }
+
+.menu-cta
+{
+    background: var(--brand-color);
+    
+    min-height: 100vh;
+    border-radius: 10%;
+}
+
+.menu-cta h2
+{ padding-bottom: 5%; }
+
+.menu-cta-wrapper
+{
+    display: grid;
+    grid-template-columns: 30% 40%;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    gap: 20px;
+
+
+    padding-bottom: 3%;
+}
+
+.menu-cta-cont
+{
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 10%;
+}
+
+.menu-cta-header
+{
+    font-family: 'Unbounded', sans-serif;
+}
+
+.menu-cta-header p
+{ font-size: var(--fs-sub-txt-menu); }
+
+.menu-cta-header h3
+{
+    font-size: var(--fs-h1-menu);
+    font-weight: 200;
+    line-height: 90%;
+}
+
+.menu-cta-main-text
+{
+    margin-block: 2%;
+    font-family: 'Arvo', serif;
+    font-size: var(--fs-txt-menu);
+}
+
+.menu-cta-main-text p
+{ margin-top: 1%; }
+
+.menu-cta-button
+{ margin-top: 2%; }
+
+.menu-cta-button a
+{
+    text-decoration: none;
+    font-family: 'Arvo', serif;
+    font-size: var(--fs-button-menu);
+    
+    outline: 2px solid var(--sec-color);
+    border-radius: 30px;
+
+    padding: 12px 36px;
+}
+
 /* -- BREAKPOINTS -- */
 
 @media screen and (max-width: 408px)
@@ -486,6 +569,10 @@ img
         --fs-h2: 1.15rem;
         --fs-h3: 4rem;
 
+        --fs-sub-txt-menu: 1rem;
+        --fs-txt-menu: 1.15rem;
+        --fs-button-menu: 1.5rem; 
+        --fs-h1-menu: 2.75rem;
         --fs-comment-txt: 1.15rem;
     }
 
@@ -674,6 +761,37 @@ img
 
     .comment-box
     { max-width: 100%; }
+
+    /* MENU CALL TO ACTION SECTION */
+
+    .mobile-menu
+    { display: block; }
+
+    .desktop-menu
+    { display: none; }
+
+    .menu-cta-wrapper
+    { 
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        padding-top: 15%;
+    }
+
+    .menu-cta
+    { border-radius: 0; }
+
+    .menu-cta-header h3, .menu-cta-main-text
+    { text-align: center; }
+
+    .menu-cta-main-text
+    { margin-inline: 5%; }
+
+    .menu-cta-button
+    { margin-bottom: 5%; }
+
 }
 
 @media screen and (min-width: 799px) and (max-width: 927px)
@@ -688,6 +806,11 @@ img
         --fs-sub-txt: 0.625rem;
         --fs-nav: 1rem;
         --fs-button: 1rem;
+
+        --fs-sub-txt-menu: 1rem;
+        --fs-txt-menu: 1.15rem;
+        --fs-button-menu: 1.5rem; 
+        --fs-h1-menu: 4rem;
 
         --logo-size: 8rem;
     }
@@ -710,7 +833,7 @@ img
         align-items: center;
     }
 
-    .hero-text-desktop h1,p
+    .hero-text-desktop h1, .hero-text-desktop p
     { text-align: center; }
 
     .hero-btn-wrap a
@@ -721,6 +844,13 @@ img
 
     .hero-btn-wrap a:last-child:hover::before
     { width: 0; }
+
+    /* MENU CALL TO ACTION SECTION */
+
+    .menu-cta-wrapper
+    {
+        gap: 50px;
+    }
 }
 
 @media screen and (min-width: 928px) and (max-width: 1045px)
@@ -735,6 +865,11 @@ img
         --fs-sub-txt: 0.75rem;
         --fs-nav: 1rem;
         --fs-button: 1.25rem;
+
+        --fs-sub-txt-menu: 1rem;
+        --fs-txt-menu: 1.15rem;
+        --fs-button-menu: 1.5rem; 
+        --fs-h1-menu: 4rem;
 
         --logo-size: 8rem;
     } 

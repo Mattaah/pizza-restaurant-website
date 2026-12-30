@@ -47,6 +47,7 @@ function swapReviewSection()
 
     mobileSection.innerHTML = desktopSection.innerHTML;
     desktopSection.innerHTML = "";
+    desktopSection.classList.remove('reviews');
 
     mobileSection.classList.add('reviews');
     const mobileH2 = document.querySelector('.h2');
