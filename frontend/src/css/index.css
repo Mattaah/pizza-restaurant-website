@@ -10,7 +10,7 @@
 :root
 {
     --brand-color: #ED2121;
-    --accent-color: #FFDA8B;
+    --accent-color: #ffcd61;
     --sec-color: #E69422;
     --ter-color: #33B250;
     --text-color: #D9D9D9;
@@ -38,9 +38,13 @@
     margin: 0;
     padding: 0;
     color: var(--text-color);
+    scroll-behavior: smooth;
 
     /* outline: 2px solid blue; */
 }
+
+html
+{ scroll-behavior: smooth; }
 
 *,
 *::before,
@@ -82,7 +86,7 @@ img
     align-items: center;
 
              /* top right bottom left */
-    padding: 1% 7% 1% 7%;
+    padding: 0 7%;
     background: var(--brand-color);
 }
 
@@ -203,17 +207,16 @@ img
 
 .hero-btn-wrap a:first-child
 {
-    background: var(--sec-color);
+
     padding: 12px 36px;
     border-radius: 30px;
-
-    transition: 100ms ease-in-out;
+    outline: rgb(255, 36, 36);
+    transition: 150ms ease-in;
 }
 
 .hero-btn-wrap a:first-child:hover
 {
-    transition: 100ms ease-in-out;
-    background: #f3a332;
+    outline: 2px solid #FFEE00;
 }
 
 .hero-btn-wrap a:last-child::before
@@ -495,7 +498,9 @@ img
 { margin-top: 1%; }
 
 .menu-cta-button
-{ margin-top: 2%; }
+{ 
+    margin-top: 2%; 
+}
 
 .menu-cta-button a
 {
@@ -503,10 +508,24 @@ img
     font-family: 'Arvo', serif;
     font-size: var(--fs-button-menu);
     
-    outline: 2px solid var(--sec-color);
-    border-radius: 30px;
+    outline: 2px solid #FFFF00;
+    border-radius: 20px;
 
     padding: 12px 36px;
+    
+    background: transparent;
+    background-image: url(../../assets/img/nav-bg-fill.png);
+    background-position: 0 -45%;
+    background-repeat: repeat-x;
+
+    transition: 300ms ease-in-out;
+}
+
+.menu-cta-button a:hover
+{
+    transition: 300ms ease-in-out;
+    color: black;
+    background-position: center;
 }
 
 /* -- BREAKPOINTS -- */
@@ -582,9 +601,6 @@ img
         --fs-h1-menu: 2.75rem;
         --fs-comment-txt: 1.15rem;
     }
-
-    .h2-about
-    { max-width: 84%; }
 
     /* NAVBAR */
 
@@ -705,6 +721,12 @@ img
         margin-inline: 8%;
     }
 
+    .h2-about
+    { 
+        font-size: var(--fs-sub-txt-menu); 
+        max-width: 84%; 
+    }
+
     .secret-section
     {
         display: flex;
@@ -741,7 +763,12 @@ img
     }
 
     .mss1,.mss2,.mss3
-    { background: var(--sec-color); }
+    { 
+        background: var(--sec-color); 
+    }
+
+    .mss1 p, .mss2 p, .mss3 p
+    { padding-inline: 1.25rem; }
 
     .mss3
     {
@@ -753,6 +780,9 @@ img
 
     .reviews
     { margin-top: 25%;}
+
+    .reviews h2
+    { padding-top: 20%; }
 
     .scroller[data-animated="true"]
     {
