@@ -10,7 +10,7 @@
 :root
 {
     --brand-color: #ED2121;
-    --accent-color: #ffcd61;
+    --accent-color: #FFCD61;
     --sec-color: #E69422;
     --ter-color: #33B250;
     --text-color: #D9D9D9;
@@ -222,7 +222,7 @@ img
 
 .hero-btn-wrap a:first-child:hover
 {
-    outline: 2px solid #FFEE00;
+    outline: 2px solid var(--accent-color);
 }
 
 .hero-btn-wrap a:last-child::before
@@ -665,6 +665,88 @@ img
     border: none;
 }
 
+/* PROMO CTA */
+
+.promo-cta
+{
+    margin-inline: 7%;
+    min-height: 95vh;
+
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.01)), url(../../assets/img/oven.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+    border-radius: 20px;
+}
+
+.promo-container
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-height: 90vh;
+    margin-left: 7%;
+}
+
+.promo-text-container h2
+{
+    font-family: 'Unbounded', sans-serif;
+    font-size: var(--fs-h1);
+    max-width: 12ch;
+    color: #FDC018;
+}
+
+.promo-text-container p
+{
+    font-family: 'Arvo', serif;
+    font-size: var(--fs-txt);
+}
+
+.promo-btn-wrap
+{
+    display: flex;
+    align-items: center;
+    margin-top: 2%;   
+}
+
+.promo-btn-wrap a
+{
+    font-family: "Arvo", serif;
+    font-size: var(--fs-button);
+    text-decoration: none;
+    position: relative;
+
+    margin-right: 3%;
+}
+
+.promo-btn-wrap a:first-child
+{
+    padding: 12px 36px;
+    border-radius: 30px;
+    outline: 2px solid rgb(255, 36, 36);
+}
+
+.promo-btn-wrap a:first-child:hover
+{ background: rgb(237, 33, 33, 1); }
+
+.promo-btn-wrap a:last-child::before
+{
+    content: '';
+    position: absolute;
+    width: 0;
+    left: 0;
+    top: 30px;
+    height: 2px;
+    display: block;
+    background: var(--text-color);
+    transition: all 500ms;
+}
+
+.promo-btn-wrap a:nth-child(2):hover::before
+{ width: 100%; }
+
 /* -- BREAKPOINTS -- */
 
 @media screen and (max-width: 408px)
@@ -836,7 +918,7 @@ img
         margin-top: 10%;
         min-width: 20ch;
 
-        outline: 2px solid #FFEE00;
+        outline: 2px solid var(--accent-color);
     }
 
     .hero-btn-wrap a:last-child:hover::before
@@ -1000,6 +1082,35 @@ img
 
     .faq-container
     { margin-inline: 7%; }
+
+    /* PROMO CTA */
+    
+    .promo-text-container
+    { 
+        margin-right: 7%;
+        text-align: center; 
+    }
+
+    .promo-btn-wrap
+    { flex-direction: column; }
+
+    .promo-text-container
+    { 
+        margin-right: 7%;
+        text-align: center; 
+    }
+
+    .promo-text-container p
+    { margin-block: 5%; }
+
+    .promo-btn-wrap a
+    { font-size: 1.25rem; }
+
+    .promo-btn-wrap a:first-child
+    { background: var(--brand-color); }
+
+    .promo-btn-wrap a:last-child
+    { display: none; }
 }
 
 @media screen and (min-width: 799px) and (max-width: 927px)
