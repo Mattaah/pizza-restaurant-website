@@ -21,7 +21,7 @@
 
     --fs-txt: 1.5rem;
     --fs-sub-txt: 1rem;
-    --fs-nav: 1.25rem;
+    --fs-nav: 1rem;
     --fs-button: 1.5rem;
 
     --fs-comment-txt: 1.25rem;
@@ -30,7 +30,7 @@
     --fs-button-menu: 1.5rem; 
     --fs-h1-menu: 5rem;
 
-    --logo-size: 12.5rem;
+    --logo-size: 8rem;
 }
 
 *
@@ -67,6 +67,13 @@ img
 }
 
 /* NAVBAR */
+
+.header
+{
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
 
 .nav
 {
@@ -580,6 +587,9 @@ img
     { max-width: 84%; }
 
     /* NAVBAR */
+
+    .header
+    { position: relative; }
 
     .nav
     { flex-direction: column; }
