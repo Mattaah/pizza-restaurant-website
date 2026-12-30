@@ -239,9 +239,7 @@ img
 }
 
 .hero-btn-wrap a:nth-child(2):hover::before
-{
-    width: 100%;
-}
+{ width: 100%; }
 
 .hero-img img
 {
@@ -479,9 +477,7 @@ img
 }
 
 .menu-cta-header
-{
-    font-family: 'Unbounded', sans-serif;
-}
+{ font-family: 'Unbounded', sans-serif; }
 
 .menu-cta-header p
 { font-size: var(--fs-sub-txt-menu); }
@@ -504,9 +500,7 @@ img
 { margin-top: 1%; }
 
 .menu-cta-button
-{ 
-    margin-top: 2%; 
-}
+{  margin-top: 2%; }
 
 .menu-cta-button a
 {
@@ -694,21 +688,27 @@ img
 {
     font-family: 'Unbounded', sans-serif;
     font-size: var(--fs-h1);
-    max-width: 12ch;
+    line-height: 90%;
     color: #FDC018;
+
+    margin-bottom: 2%;
+    max-width: 12ch;
 }
 
 .promo-text-container p
 {
     font-family: 'Arvo', serif;
     font-size: var(--fs-txt);
+
+    margin: 0 auto;
 }
 
 .promo-btn-wrap
 {
     display: flex;
     align-items: center;
-    margin-top: 2%;   
+    margin-right: 7%;
+    margin-top: 2%;  
 }
 
 .promo-btn-wrap a
@@ -717,7 +717,6 @@ img
     font-size: var(--fs-button);
     text-decoration: none;
     position: relative;
-
     margin-right: 3%;
 }
 
@@ -799,9 +798,7 @@ img
     { line-height: 50px; }
 
     .hero-text-mobile
-    {
-        margin: 0 auto;
-    }
+    { margin: 0 auto; }
 }
 
 @media screen and (max-width: 798px)
@@ -983,9 +980,7 @@ img
     }
 
     .mss1,.mss2,.mss3
-    { 
-        background: var(--sec-color); 
-    }
+    { background: var(--sec-color); }
 
     .mss1 p, .mss2 p, .mss3 p
     { padding-inline: 1.25rem; }
@@ -1101,7 +1096,10 @@ img
     }
 
     .promo-text-container p
-    { margin-block: 5%; }
+    { 
+        margin-block: 5%; 
+        max-width: 30ch;
+    }
 
     .promo-btn-wrap a
     { font-size: 1.25rem; }
